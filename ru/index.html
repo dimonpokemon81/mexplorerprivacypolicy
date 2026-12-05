@@ -13,7 +13,7 @@
             style="font-size: 20px;font-weight: bold;">MExplorer</span></div>
     <div style="font-size: 20px;">Разработчик: Pisekau Dzmitry</div>
     <div style="margin-top: 5x;font-size: 20px;">
-        Последнее обновление: 10 июля 2025 г.<br>
+        Последнее обновление: 5 декабря 2026 г.<br>
         Ваша конфиденциальность важна для нас, и мы стремимся
         защищать вашу конфиденциальность. Пожалуйста, уделите немного времени,
         чтобы ознакомиться с нашей Политикой Конфиденциальности и сообщите нам,
@@ -38,7 +38,7 @@
             <span>
                 <span style="font-weight:500;">
                     Примечание:
-                </span>Ни одно из ниже перечисленных разрешений выдается без вашего ведома.
+                </span>Ни одно из нижеперечисленных разрешений не выдается без вашего ведома.
                         Все разрешения запрашиваются динамически через диалоговые окна.
             </span>
     </div>
@@ -50,7 +50,7 @@
                 READ_EXTERNAL_STORAGE:
             </span>
             Позволяет приложению считывать данные с внешнего хранилища.
-            (Android 12 (api 32) и ниже)
+            (Android 12 (API 32) и ниже)
         </div>
         <div style="margin-top: 5px;">
             <span style="font-weight:500;">
@@ -58,22 +58,27 @@
             </span>
             Позволяет приложению записывать (также означает: переименовывать/копировать/удалять)
             данные на внешнее хранилище (кроме SD-карт).
-            (Android 10 (api 29) и ниже)
+            (Android 10 (API 29) и ниже)
         </div>
         <div style="margin-top: 5px;">
             <span style="font-weight:540;">
                 READ_MEDIA_VIDEO/READ_MEDIA_AUDIO:
             </span>
             Позволяет приложению считывать видео/аудиофайлы с внешнего хранилища.
-            (Android 13 (api 33) и выше)
+            (Android 13 (API 33) и выше)
         </div>
         <div style="margin-top: 5px;">
             <span style="font-weight:500;">
                 MANAGE_EXTERNAL_STORAGE:
             </span>
-            Позволяет приложению записывать (также означает: переименовывать/копировать/удалять)
-            данные на внешнее хранилище/SD-карту. Данное разрешение может быть отозвано в любое время.
-            (Android 11 (api 30) and above)
+            Позволяет приложению находить, считывать и управлять (переименовывать/копировать/удалять) 
+            всеми поддерживаемыми аудио- и видеоформатами во внутреннем хранилище и на SD-картах.
+             Стандартные медиа-разрешения Android (READ_MEDIA_VIDEO / READ_MEDIA_AUDIO) индексируют
+              только распространённые форматы и скрывают от приложения устаревшие или специализированные 
+              медиаконтейнеры (такие как .bik, .rm, .vob, .asf, .dv, .mxf, .dts, .wma и др.). 
+              Полный доступ к хранилищу необходим для того, чтобы встроенный движок FFmpeg мог 
+              напрямую находить и воспроизводить эти медиафайлы. Данное разрешение может быть отозвано 
+              в любое время в системных настройках. (Android 11 (API 30) и выше)
         </div>
         <div style="margin-top: 5px;">
             Дополнительно
@@ -120,6 +125,73 @@
         вам об этом посредством всплывающих уведомлений в приложении, чтобы вы могли
         быть в курсе любых изменений, внесенных в настоящую политику.
     </div>
+
+        <div style="margin-top: 30px;font-size: 20px;font-weight: bold;">ЛИЦЕНЗИИ С ОТКРЫТЫМ ИСХОДНЫМ КОДОМ</div>
+    <div style="margin-top: 10px;font-size: 20px;">
+
+        <div style="margin-top: 5px;font-size: 20px;">
+        MExplorer использует следующие библиотеки с открытым исходным кодом:
+        </div>
+     
+        <div style="margin-top: 10px;">
+            <span style="font-weight:540;">
+                1. FFmpeg:
+            </span>
+            Это программное обеспечение использует библиотеки проекта FFmpeg (<a href="https://ffmpeg.org"
+            style="color: rgb(82, 151, 163);">
+                https://ffmpeg.org
+            </a>) на условиях Стандартной общественной лицензии ограниченного применения GNU (LGPL) версии 2.1 или более поздней. FFmpeg является товарным знаком Фабриса Беллара (Fabrice Bellard), основателя проекта FFmpeg.
+            Библиотеки FFmpeg подключены динамически в виде разделяемых библиотек (.so) и собраны с параметрами, совместимыми с LGPL 
+            (--disable-gpl --disable-nonfree).
+            Полный текст лицензии LGPL v2.1 доступен по адресу: 
+            <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html" style="color: rgb(82, 151, 163);">
+                https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html</a>
+            Полный исходный код версии FFmpeg, используемой в данном приложении, предоставляется по запросу по адресу <span
+            style="color: rgb(82, 151, 163);">mexplorersupp@gmail.com</span>.
+        </div>
+
+        <div style="margin-top: 5px;">
+            <span style="font-weight:540;">
+                2. libvpx (WebM Project):
+            </span>
+            Copyright (c) 2010, Авторы проекта WebM. Все права защищены.
+            Лицензировано по лицензии BSD 3-Clause: 
+            <a href="https://www.webmproject.org/license/software/" style="color: rgb(82, 151, 163);">
+                https://www.webmproject.org/license/software/</a>
+        </div>
+
+        <div style="margin-top: 5px;">
+            <span style="font-weight:540;">
+                3. LAME MP3 Encoder (libmp3lame):
+            </span>
+             Copyright (c) 1999–2011 Проект LAME.
+             Лицензировано по Стандартной общественной библиотечной/ограниченной лицензии GNU (LGPL) версии 2:
+            <a href="https://lame.sourceforge.io/license.txt" style="color: rgb(82, 151, 163);">
+                https://lame.sourceforge.io/license.txt</a>
+        </div>
+
+        <div style="margin-top: 5px;">
+            <span style="font-weight:540;">
+                4. zlib:
+            </span>
+             Copyright (C) 1995–2024 Жан-Лу Гайи и Марк Адлер (Jean-loup Gailly and Mark Adler).
+             Лицензировано по лицензии zlib:
+            <a href="https://zlib.net/zlib_license.html" style="color: rgb(82, 151, 163);">
+                https://zlib.net/zlib_license.html</a>
+        </div>
+
+        <div style="margin-top: 5px;">
+            <span style="font-weight:540;">
+               5. AndroidX Media3 (ExoPlayer):
+            </span>
+             Copyright (C) Проект Android Open Source Project.
+             Лицензировано по лицензии Apache версии 2.0:
+            <a href="https://www.apache.org/licenses/LICENSE-2.0" style="color: rgb(82, 151, 163);">
+                https://www.apache.org/licenses/LICENSE-2.0</a>
+        </div>
+
+    </div>
+
 
 </body>
 
